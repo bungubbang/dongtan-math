@@ -1,0 +1,13 @@
+{
+  "name": "동탄원정대",
+  "short_name": "동탄원정대",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#0b3328",
+  "theme_color": "#164b35",
+  "icons": [
+    { "src": "icon-192.png?v=2d1bacc4", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png?v=aedf7a37", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

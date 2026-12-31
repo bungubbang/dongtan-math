@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="forest" x2="0" y2="1">
+      <stop stop-color="#216343"/><stop offset="1" stop-color="#0b3328"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".2" y2="1">
+      <stop stop-color="#e5ff83"/><stop offset="1" stop-color="#83d247"/>
+    </linearGradient>
+    <linearGradient id="page" x2="0" y2="1">
+      <stop stop-color="#fffce2"/><stop offset="1" stop-color="#ffe4a2"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffe099"/><stop offset="1" stop-color="#f4a639"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#forest)"/>
+  <g id="badge" transform="translate(0 1)">
+    <path fill="#ffda71" d="M29 4Q30 10 36 11Q30 12 29 18Q28 12 22 11Q28 10 29 4Z"/>
+    <path fill="url(#leaf)" d="M29 42Q30 36 27 33C15 33 12 23 8 17Q7 15 10 15C21 13 29 18 31 28Q32 32 33 28C34 16 44 10 53 10Q56 10 55 13C52 24 48 31 37 31Q34 35 35 42Z"/>
+    <path fill="#f1ffb7" d="M10 16Q20 13 26 21Q19 17 10 16ZM37 22Q41 11 53 11Q43 14 37 22Z"/>
+    <path fill="#1e8142" d="M17 21Q28 24 30 34Q25 27 17 21ZM47 17Q39 25 35 32Q36 22 47 17Z"/>
+    <path fill="url(#gold)" d="M7 40Q7 38 10 38Q24 37 32 43Q40 37 54 38Q57 38 57 40V50Q57 52 55 52Q42 51 34 56Q32 57 30 56Q22 51 9 52Q7 52 7 50Z"/>
+    <path fill="url(#page)" d="M11 37Q11 35 13 35Q25 34 32 41Q39 34 51 35Q53 35 53 37V47Q42 46 32 53Q22 46 11 47Z"/>
+    <path fill="#f5af46" d="M29 38.4L32 41L35 38.4L32 53Z"/>
+  </g>
+</svg>
